@@ -1,0 +1,11 @@
+{
+    "test":"test",
+    "company":{
+        "required":{
+            "logo":"Logo is required",
+            "name":"Company name is required",
+            "country":"Country is required"
+        },
+        "logo.size":"Company logo maximum size exceeded"
+    }
+}

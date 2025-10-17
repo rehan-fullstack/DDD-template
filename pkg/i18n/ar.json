@@ -1,0 +1,11 @@
+{
+    "test": "هذا اختبار!",
+    "company":{
+        "required":{
+            "logo":"Logo is required (arabic)",
+            "name":"Company name is required (arabic)",
+            "country":"Country is required (arabic)"
+        },
+        "logo.size":"Company logo maximum size exceeded (arabic)"
+    }
+}
